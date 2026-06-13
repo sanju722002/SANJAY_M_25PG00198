@@ -1,0 +1,11 @@
+.env
+
+data/
+vector_store/
+reports/
+
+__pycache__/
+*.pyc
+
+venv/
+.venv/
